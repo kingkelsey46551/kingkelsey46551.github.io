@@ -1,0 +1,1803 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index,follow">
+  <meta name="bingbot" content="index,follow">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+  <title>撸管炸膛是什么意思 - 枪械科普 | 故障解析与预防指南</title>
+  <meta name="description" content="撸管炸膛是什么意思？一文讲透枪械炸膛背后真实原因，包括弹药质量、枪管状态、操作规范三大焦点，并给出具体可落地的安全建议。军迷朋友不容错过，立即浏览完整图文指南，学会预防手段，从源头避免炸膛风险，从此安心玩枪，遇到可疑情况及时停火检查，安全射击最重要。">
+  <meta name="keywords" content="撸管炸膛是什么意思, 枪械炸膛原因, 炸膛预防, 枪管保养, 弹药安全, 射击安全, 军事科普">
+  <style>
+    /* ===== CSS Variables ===== */
+    :root {
+      --primary: #f59e0b;
+      --primary-dark: #b45309;
+      --primary-glow: rgba(245, 158, 11, 0.35);
+      --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+      --bg-solid: #0f172a;
+      --card-bg: rgba(255, 255, 255, 0.07);
+      --card-border: rgba(255, 255, 255, 0.12);
+      --card-border-hover: rgba(245, 158, 11, 0.5);
+      --text-light: #e2e8f0;
+      --text-content: #cbd5e1;
+      --text-muted: #94a3b8;
+      --text-dark: #0f172a;
+      --radius-card: 24px;
+      --radius-pill: 70px;
+      --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.3);
+      --shadow-hover: 0 16px 40px rgba(0, 0, 0, 0.45);
+      --font-main: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    /* ===== Reset 与全局 ===== */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: var(--font-main);
+      font-size: 17px;
+      line-height: 1.9;
+      background: var(--bg-gradient);
+      color: var(--text-content);
+      overflow-x: hidden;
+      position: relative;
+      min-height: 100vh;
+    }
+    /* ===== 轻量动态粒子背景 ===== */
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.12) 0%, transparent 70%);
+      z-index: 0;
+      pointer-events: none;
+      animation: floatParticle 14s ease-in-out infinite alternate;
+    }
+    body::before {
+      top: 10%;
+      left: -80px;
+    }
+    body::after {
+      bottom: 10%;
+      right: -80px;
+      animation-delay: -7s;
+    }
+    @keyframes floatParticle {
+      0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 0.5;
+      }
+      50% {
+        transform: translate(40px, -30px) scale(1.2);
+        opacity: 0.9;
+      }
+      100% {
+        transform: translate(-20px, 20px) scale(0.9);
+        opacity: 0.4;
+      }
+    }
+    /* ===== 安全容器 ===== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+    /* ===== 固定顶部导航 ===== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 999;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--card-border);
+    }
+    .navbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .logo-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .logo-icon svg {
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke: var(--text-dark);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .logo-text {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text-light);
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+    .nav-menu a {
+      color: var(--text-content);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    .nav-menu a:hover {
+      color: var(--primary);
+    }
+    /* ===== Banner ===== */
+    .banner {
+      min-height: 650px;
+      height: 65vh;
+      display: flex;
+      align-items: center;
+      background: var(--bg-solid) url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='10' cy='10' r='2' fill='%23f59e0b' fill-opacity='0.2'/%3E%3C/svg%3E");
+      background-size: 60px 60px;
+      position: relative;
+      overflow: hidden;
+      padding-top: 80px;
+    }
+    .banner::before,
+    .banner::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      opacity: 0.35;
+      z-index: 0;
+    }
+    .banner::before {
+      width: 320px;
+      height: 320px;
+      background: #f59e0b;
+      top: -80px;
+      left: 30%;
+      animation: slowSpin 12s ease-in-out infinite alternate;
+    }
+    .banner::after {
+      width: 280px;
+      height: 280px;
+      background: #0ea5e9;
+      bottom: -60px;
+      right: 15%;
+      animation: slowSpin 16s ease-in-out infinite alternate-reverse;
+    }
+    @keyframes slowSpin {
+      0% {
+        transform: scale(1) translate(0, 0);
+      }
+      100% {
+        transform: scale(1.15) translate(30px, -20px);
+      }
+    }
+    .banner-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 60px;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 2;
+    }
+    .banner-left {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .banner-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--text-dark);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 8px 18px;
+      border-radius: 100px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    }
+    .banner-tag svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--primary-dark);
+    }
+    .banner h1 {
+      font-size: clamp(32px, 4.8vw, 52px);
+      font-weight: 900;
+      color: var(--text-light);
+      line-height: 1.2;
+      letter-spacing: 1px;
+    }
+    .banner-desc {
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 480px;
+      line-height: 1.8;
+    }
+    .banner-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .banner-tags span {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--text-content);
+      font-size: 13px;
+      padding: 6px 16px;
+      border-radius: 100px;
+      backdrop-filter: blur(8px);
+    }
+    .banner-btns {
+      display: flex;
+      gap: 16px;
+      margin-top: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      border-radius: 100px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--text-dark);
+      box-shadow: 0 4px 20px var(--primary-glow);
+    }
+    .btn-primary:hover {
+      background: #fbbf24;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px var(--primary-glow);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--text-light);
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+    }
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-2px);
+    }
+    /* 右侧窗口 */
+    .banner-right {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .mock-window {
+      width: 100%;
+      max-width: 540px;
+      background: #0b1220;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+      animation: floatWindow 6s ease-in-out infinite alternate;
+    }
+    @keyframes floatWindow {
+      0% {
+        transform: translateY(0);
+      }
+      100% {
+        transform: translateY(-12px);
+      }
+    }
+    .mock-window-top {
+      display: flex;
+      gap: 8px;
+      padding: 14px 16px;
+      background: rgba(255, 255, 255, 0.04);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .mock-window-top span {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #ef4444;
+    }
+    .mock-window-top span:nth-child(2) {
+      background: #f59e0b;
+    }
+    .mock-window-top span:nth-child(3) {
+      background: #10b981;
+    }
+    .mock-window-body {
+      display: flex;
+      gap: 0;
+      min-height: 260px;
+    }
+    .mock-left {
+      width: 28%;
+      padding: 20px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      border-right: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .mock-left .icon-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .mock-left .icon-box svg {
+      width: 28px;
+      height: 28px;
+      stroke: var(--text-dark);
+    }
+    .mock-left .name {
+      color: var(--text-light);
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .mock-left .model {
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+    .mock-center {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .mock-right {
+      width: 30%;
+      padding: 18px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      border-left: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .mock-right .stat {
+      padding: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 10px;
+      text-align: center;
+    }
+    .mock-right .stat .value {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .mock-right .stat .label {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    /* ===== 通用模块标题 ===== */
+    .section-title {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .section-title h2 {
+      font-size: clamp(26px, 3.6vw, 38px);
+      font-weight: 900;
+      color: var(--text-light);
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+    }
+    .section-title p {
+      color: var(--text-muted);
+      font-size: 15px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    /* ===== 核心优势 ===== */
+    .advantage-section {
+      padding: 100px 0;
+      background: rgba(15, 23, 42, 0.6);
+      position: relative;
+    }
+    .advantage-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .advantage-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-pill);
+      padding: 40px 32px;
+      text-align: center;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(12px);
+    }
+    .advantage-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--card-border-hover);
+      box-shadow: var(--shadow-hover);
+    }
+    .advantage-card .adv-icon {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 22px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, var(--primary), #fbbf24);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .advantage-card .adv-icon svg {
+      width: 36px;
+      height: 36px;
+      stroke: var(--text-dark);
+      stroke-width: 2;
+      fill: none;
+    }
+    .advantage-card h3 {
+      font-size: 19px;
+      color: var(--text-light);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .advantage-card p {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+    /* ===== 精选视频 ===== */
+    .video-section {
+      padding: 100px 0;
+      background: var(--bg-solid);
+    }
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .video-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(8px);
+    }
+    .video-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--card-border-hover);
+      box-shadow: var(--shadow-hover);
+    }
+    .video-thumbnail {
+      position: relative;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .video-thumbnail .cat-tag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(15, 23, 42, 0.8);
+      color: var(--text-light);
+      font-size: 12px;
+      padding: 5px 14px;
+      border-radius: 100px;
+      backdrop-filter: blur(6px);
+      z-index: 2;
+    }
+    .video-thumbnail .cat-tag svg {
+      width: 14px;
+      height: 14px;
+    }
+    .play-btn {
+      width: 64px;
+      height: 64px;
+      background: rgba(245, 158, 11, 0.9);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 12px rgba(245, 158, 11, 0.2);
+      transition: all 0.3s ease;
+      z-index: 2;
+    }
+    .play-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: var(--text-dark);
+      margin-left: 4px;
+    }
+    .video-card:hover .play-btn {
+      transform: scale(1.12);
+      box-shadow: 0 0 0 18px rgba(245, 158, 11, 0.25);
+    }
+    .video-duration {
+      position: absolute;
+      bottom: 14px;
+      right: 14px;
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--text-light);
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 100px;
+      z-index: 2;
+    }
+    .video-info {
+      padding: 22px;
+    }
+    .video-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text-light);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 10px;
+    }
+    .video-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.8;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+    .video-meta {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+    .video-meta span {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .video-meta svg {
+      width: 14px;
+      height: 14px;
+    }
+    .video-card .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tag-video {
+      background: var(--primary);
+      color: var(--text-dark);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 14px;
+      border-radius: 100px;
+    }
+    .tag {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--text-muted);
+      font-size: 12px;
+      padding: 4px 14px;
+      border-radius: 100px;
+    }
+    /* ===== 相关资讯 ===== */
+    .news-section {
+      padding: 100px 0;
+      background: rgba(15, 23, 42, 0.5);
+    }
+    .section-line {
+      width: 72px;
+      height: 4px;
+      background: var(--primary);
+      border-radius: 4px;
+      margin: 0 auto 48px;
+    }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      grid-auto-rows: 1fr;
+    }
+    .news-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-card);
+      padding: 26px;
+      min-height: 240px;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(8px);
+    }
+    .news-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--card-border-hover);
+      box-shadow: var(--shadow-hover);
+    }
+    .news-date {
+      font-size: 13px;
+      color: rgba(245, 158, 11, 0.7);
+      margin-bottom: 14px;
+    }
+    .news-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-light);
+      line-height: 1.5;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-bottom: 12px;
+      min-height: 54px;
+    }
+    .news-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.8;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+    .news-link {
+      margin-top: auto;
+      font-size: 14px;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .news-link:hover {
+      color: var(--primary);
+    }
+    /* ===== FAQ ===== */
+    .faq-section {
+      padding: 100px 0;
+      background: var(--bg-solid);
+    }
+    .faq-list {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .faq-item {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-card);
+      padding: 0;
+      overflow: hidden;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .faq-item:hover {
+      border-color: var(--card-border-hover);
+      box-shadow: var(--shadow-card);
+    }
+    .faq-question {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 22px 28px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .faq-question i {
+      width: 22px;
+      text-align: center;
+      color: var(--primary);
+      font-size: 18px;
+    }
+    .faq-question h3 {
+      flex: 1;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 0;
+    }
+    .faq-icon {
+      width: 20px;
+      height: 20px;
+      position: relative;
+      flex-shrink: 0;
+    }
+    .faq-icon::before,
+    .faq-icon::after {
+      content: "";
+      position: absolute;
+      background: var(--text-muted);
+      transition: transform 0.3s ease;
+    }
+    .faq-icon::before {
+      width: 2px;
+      height: 14px;
+      top: 3px;
+      left: 9px;
+    }
+    .faq-icon::after {
+      width: 14px;
+      height: 2px;
+      top: 9px;
+      left: 3px;
+    }
+    .faq-item.active .faq-icon::before {
+      transform: scaleY(0);
+    }
+    .faq-answer {
+      padding: 0 28px 22px 66px;
+      display: none;
+    }
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+    .faq-answer ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .faq-answer li {
+      font-size: 15px;
+      line-height: 1.8;
+      color: var(--text-content);
+      position: relative;
+      padding-left: 14px;
+    }
+    .faq-answer li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 12px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--primary);
+    }
+    /* ===== 评论区 ===== */
+    .comment-section {
+      padding: 100px 0;
+      background: rgba(15, 23, 42, 0.5);
+    }
+    .comment-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      padding: 40px;
+      display: flex;
+      gap: 40px;
+    }
+    .comment-form-wrap {
+      flex: 0 0 360px;
+      padding: 28px;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: var(--radius-card);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      align-self: flex-start;
+    }
+    .comment-form-wrap input,
+    .comment-form-wrap textarea {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 14px 18px;
+      font-size: 15px;
+      color: var(--text-light);
+      font-family: inherit;
+      margin-bottom: 16px;
+      transition: border-color 0.3s ease;
+    }
+    .comment-form-wrap input::placeholder,
+    .comment-form-wrap textarea::placeholder {
+      color: var(--text-muted);
+    }
+    .comment-form-wrap input:focus,
+    .comment-form-wrap textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+    .comment-form-wrap textarea {
+      height: 140px;
+      resize: vertical;
+    }
+    .comment-form-wrap .submit-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary);
+      color: var(--text-dark);
+      border: none;
+      padding: 12px 28px;
+      border-radius: 100px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .comment-form-wrap .submit-btn:hover {
+      background: #fbbf24;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px var(--primary-glow);
+    }
+    .comment-list-wrap {
+      flex: 1;
+    }
+    .comment-list {
+      max-height: 520px;
+      overflow-y: auto;
+      padding-right: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .comment-list::-webkit-scrollbar {
+      width: 6px;
+    }
+    .comment-list::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 6px;
+    }
+    .comment-item {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: var(--radius-card);
+      padding: 18px 20px;
+    }
+    .comment-user {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .user-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), #0ea5e9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-dark);
+    }
+    .user-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-light);
+    }
+    .comment-time {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .comment-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.08);
+      padding: 3px 12px;
+      border-radius: 100px;
+      margin-bottom: 10px;
+    }
+    .comment-text {
+      font-size: 15px;
+      line-height: 1.8;
+      color: var(--text-content);
+      margin-bottom: 12px;
+    }
+    .comment-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .comment-actions .reply {
+      font-size: 13px;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+    .comment-actions .stats {
+      display: flex;
+      gap: 14px;
+    }
+    .comment-actions .stats span {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .comment-loadmore {
+      text-align: center;
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-top: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    /* ===== 页脚 ===== */
+    .site-footer {
+      padding: 40px 0;
+      background: #0b1220;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      text-align: center;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    /* ===== 响应式 ===== */
+    @media (max-width: 992px) {
+      .banner-inner {
+        flex-direction: column;
+        gap: 40px;
+        padding-top: 40px;
+        padding-bottom: 60px;
+      }
+      .banner {
+        height: auto;
+        min-height: auto;
+      }
+      .banner-left,
+      .banner-right {
+        width: 100%;
+      }
+      .mock-window {
+        max-width: 100%;
+      }
+      .advantage-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .video-grid,
+      .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .comment-container {
+        flex-direction: column;
+        padding: 24px;
+      }
+      .comment-form-wrap {
+        flex: 1 1 auto;
+      }
+    }
+    @media (max-width: 768px) {
+      body {
+        font-size: 16px;
+      }
+      .navbar-inner {
+        height: 58px;
+        padding: 0 16px;
+      }
+      .logo-text {
+        font-size: 17px;
+      }
+      .nav-menu {
+        gap: 14px;
+      }
+      .nav-menu a {
+        font-size: 14px;
+      }
+      .banner {
+        padding-top: 100px;
+      }
+      .banner-inner {
+        padding: 0 16px;
+      }
+      .banner h1 {
+        font-size: 30px;
+      }
+      .banner-desc {
+        font-size: 15px;
+      }
+      .banner-btns {
+        flex-direction: column;
+        width: 100%;
+      }
+      .btn {
+        justify-content: center;
+      }
+      .advantage-grid,
+      .video-grid,
+      .news-grid {
+        grid-template-columns: 1fr;
+      }
+      .section-title h2 {
+        font-size: 26px;
+      }
+      .comment-container {
+        padding: 16px;
+      }
+      .comment-list {
+        max-height: 480px;
+      }
+    }
+    /* ===== 加载动画 ===== */
+    .fade-in {
+      animation: fadeIn 1s ease both;
+    }
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    /* ===== SVG 环形仪表盘样式 ===== */
+    .gauge-ring {
+      transition: stroke-dasharray 1.2s ease;
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== 固定顶部导航 ===== -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"/>
+            <circle cx="12" cy="12" r="5"/>
+            <circle cx="12" cy="12" r="1" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="logo-text">膛线社</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#section-advantage">核心优势</a></li>
+        <li><a href="#section-video">精选视频</a></li>
+        <li><a href="#section-news">相关资讯</a></li>
+        <li><a href="#section-faq">常见问题</a></li>
+        <li><a href="#section-comment">评论区</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- ===== 首屏 Banner ===== -->
+  <header class="banner">
+    <div class="banner-inner">
+      <div class="banner-left fade-in">
+        <span class="banner-tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+          最新军事科普
+        </span>
+        <h1>撸管炸膛<br>是什么意思？</h1>
+        <p class="banner-desc">
+          射击爱好者圈的「撸管」指快速拉动枪机或套筒的动作，而「炸膛」就是枪管爆裂。想了解背后的物理原理和真实案例？一文说清。
+        </p>
+        <div class="banner-tags">
+          <span>枪械故障</span>
+          <span>安全射击</span>
+          <span>弹药知识</span>
+          <span>影视误区</span>
+        </div>
+        <div class="banner-btns">
+          <a href="#section-video" class="btn btn-primary">观看视频解析</a>
+          <a href="#section-faq" class="btn btn-outline">常见问题</a>
+        </div>
+      </div>
+      <div class="banner-right fade-in">
+        <div class="mock-window">
+          <div class="mock-window-top">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="mock-window-body">
+            <div class="mock-left">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" stroke-width="2" fill="none">
+                  <path d="M4 6h16v12H4z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </div>
+              <span class="name">膛线检测</span>
+              <span class="model">Gauge-X</span>
+            </div>
+            <div class="mock-center">
+              <svg width="140" height="140" viewBox="0 0 140 140">
+                <circle cx="70" cy="70" r="52" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="10"/>
+                <circle cx="70" cy="70" r="52" fill="none" stroke="#f59e0b" stroke-width="10" stroke-linecap="round" stroke-dasharray="280.5 326" transform="rotate(-90 70 70)"/>
+                <text x="70" y="76" text-anchor="middle" fill="#e2e8f0" font-size="18" font-weight="700">86%</text>
+              </svg>
+            </div>
+            <div class="mock-right">
+              <div class="stat"><div class="value">3.2x</div><div class="label">膛压峰值</div></div>
+              <div class="stat"><div class="value">72mm</div><div class="label">裂纹长度</div></div>
+              <div class="stat"><div class="value">0.15s</div><div class="label">爆裂时间</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ===== 核心优势模块 ===== -->
+  <section class="advantage-section" id="section-advantage">
+    <div class="container">
+      <div class="section-title">
+        <h2>为什么选择我们</h2>
+        <p>专注枪械安全科普，帮每一位军迷远离炸膛风险</p>
+      </div>
+      <div class="advantage-grid">
+        <article class="advantage-card">
+          <div class="adv-icon">
+            <svg viewBox="0 0 24 24" stroke-width="2">
+              <path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>专业科普解读</h3>
+          <p>深入浅出，从物理化学层面讲透炸膛机理</p>
+        </article>
+        <article class="advantage-card">
+          <div class="adv-icon">
+            <svg viewBox="0 0 24 24" stroke-width="2">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M12 1v4m0 14v4M4.2 4.2l2.8 2.8m10 10 2.8 2.8M1 12h4m14 0h4M4.2 19.8l2.8-2.8M17 7l2.8-2.8"/>
+            </svg>
+          </div>
+          <h3>多维度原因</h3>
+          <p>弹药、枪管、操作三大层面全覆盖分析</p>
+        </article>
+        <article class="advantage-card">
+          <div class="adv-icon">
+            <svg viewBox="0 0 24 24" stroke-width="2">
+              <path d="M12 22s8-4 8-10V6l-8-4-8 4v6c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3>实用安全指南</h3>
+          <p>从持枪到保养，给你可落地执行的安全清单</p>
+        </article>
+        <article class="advantage-card">
+          <div class="adv-icon">
+            <svg viewBox="0 0 24 24" stroke-width="2">
+              <rect x="2" y="4" width="20" height="16" rx="3"/>
+              <path d="M10 9l6 3-6 3V9z"/>
+            </svg>
+          </div>
+          <h3>影视真实案例</h3>
+          <p>结合热门影视剧名场面，剖析真假虚实</p>
+        </article>
+        <article class="advantage-card">
+          <div class="adv-icon">
+            <svg viewBox="0 0 24 24" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 00-3-3.87"/>
+            </svg>
+          </div>
+          <h3>专家经验整合</h3>
+          <p>老枪迷与职业射手实操心得大公开</p>
+        </article>
+        <article class="advantage-card">
+          <div class="adv-icon">
+            <svg viewBox="0 0 24 24" stroke-width="2">
+              <path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              <path d="M12 7v5l3 3"/>
+            </svg>
+          </div>
+          <h3>持续更新</h3>
+          <p>追踪行业动态与新型弹药评测，资讯不过期</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- ===== 精选视频模块 ===== -->
+  <section class="video-section" id="section-video">
+    <div class="container">
+      <div class="section-title">
+        <h2>精选与<span style="color: var(--primary);">炸膛</span>深度解析视频</h2>
+        <p>多组实拍素材与三维动画，还原事发现场</p>
+      </div>
+      <div class="video-grid">
+        <article class="video-card">
+          <div class="video-thumbnail" style="background: linear-gradient(135deg, #334155, #1e293b);">
+            <span class="cat-tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+              </svg>
+              实拍分析
+            </span>
+            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+            <span class="video-duration">04:36</span>
+          </div>
+          <div class="video-info">
+            <h3 class="video-title">炸膛瞬间合集：监控画面逐帧解析</h3>
+            <p class="video-desc">通过高速摄影和监控回放，逐帧拆解各类枪械炸膛瞬间的动力学过程。</p>
+            <div class="video-meta">
+              <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 2h20v16H2z"/></svg> 28.6万</span>
+              <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l4-4h16V2H2z"/></svg> 1.2万</span>
+            </div>
+            <div class="tags">
+              <span class="tag-video">实拍</span>
+              <span class="tag">慢镜头</span>
+            </div>
+          </div>
+        </article>
+        <article class="video-card">
+          <div class="video-thumbnail" style="background: linear-gradient(135deg, #1e293b, #0f172a);">
+            <span class="cat-tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="4" width="16" height="16" rx="2"/>
+              </svg>
+              三维动画
+            </span>
+            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+            <span class="video-duration">07:12</span>
+          </div>
+          <div class="video-info">
+            <h3 class="video-title">枪管内部探秘：内膛磨损如何引发灾难</h3>
+            <p class="video-desc">三维透视枪管内部结构，模拟膛线磨损和金属疲劳引发炸膛的全过程。</p>
+            <div class="video-meta">
+              <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 2h20v16H2z"/></svg> 19.2万</span>
+              <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l4-4h16V2H2z"/></svg> 9680</span>
+            </div>
+            <div class="tags">
+              <span class="tag-video">科普</span>
+              <span class="tag">3D</span>
+            </div>
+          </div>
+        </article>
+        <article class="video-card">
+          <div class="video-thumbnail" style="background: linear-gradient(135deg, #78350f, #451a03);">
+            <span class="cat-tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 12H4m8-6v12"/>
+              </svg>
+              弹药危害
+            </span>
+            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+            <span class="video-duration">05:48</span>
+          </div>
+          <div class="video-info">
+            <h3 class="video-title">劣质弹药有多可怕？装药过量的致命后果</h3>
+            <p class="video-desc">对比测试标准弹药和劣质复装弹，揭示膛压异常升高的全过程。</p>
+            <div class="video-meta">
+              <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 2h20v16H2z"/></svg> 36.1万</span>
+              <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l4-4h16V2H2z"/></svg> 2.3万</span>
+            </div>
+            <div class="tags">
+              <span class="tag-video">警示</span>
+              <span class="tag">测试</span>
+            </div>
+          </div>
+        </article>
+        <article class="video-card">
+          <div class="video-thumbnail" style="background: linear-gradient(135deg, #1e3a8a, #1e293b);">
+            <span class="cat-tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 3v18M5 7l14-4v14L5 21M5 12l14-4"/>
+              </svg>
+              影视解析
+            </span>
+            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+            <span class="video-duration">08:30</span>
+          </div>
+          <div class="video-info">
+            <h3 class="video-title">影视剧炸膛名场面：哪些情节完全不科学</h3>
+            <p class="video-desc">盘点电影里那些夸张的炸膛镜头，用物理知识逐一拆解真伪。</p>
+            <div class="video-meta">
+              <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 2h20v16H2z"/></svg> 52.4万</span>
+              <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l4-4h16V2H2z"/></svg> 3.8万</span>
+            </div>
+            <div class="tags">
+              <span class="tag-video">影评</span>
+              <span class="tag">辟谣</span>
+            </div>
+          </div>
+        </article>
+        <article class="video-card">
+          <div class="video-thumbnail" style="background: linear-gradient(135deg, #065f46, #022c22);">
+            <span class="cat-tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7v10l10 5 10-5V7l-10-5z"/>
+              </svg>
+              安全教学
+            </span>
+            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+            <span class="video-duration">12:24</span>
+          </div>
+          <div class="video-info">
+            <h3 class="video-title">安全射击指南：从持枪姿势到日常保养</h3>
+            <p class="video-desc">三步安全检查法，养成好习惯杜绝炸膛隐患。</p>
+            <div class="video-meta">
+              <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 2h20v16H2z"/></svg> 42.7万</span>
+              <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l4-4h16V2H2z"/></svg> 4.1万</span>
+            </div>
+            <div class="tags">
+              <span class="tag-video">教学</span>
+              <span class="tag">新手必看</span>
+            </div>
+          </div>
+        </article>
+        <article class="video-card">
+          <div class="video-thumbnail" style="background: linear-gradient(135deg, #4c1d95, #2e1065);">
+            <span class="cat-tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 6v6l4 2"/>
+              </svg>
+              材料研究
+            </span>
+            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+            <span class="video-duration">06:55</span>
+          </div>
+          <div class="video-info">
+            <h3 class="video-title">枪械材料学：钢铁如何承受极限膛压</h3>
+            <p class="video-desc">从冶金学角度看枪管钢材的选择和热处理工艺。</p>
+            <div class="video-meta">
+              <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 2h20v16H2z"/></svg> 15.9万</span>
+              <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l4-4h16V2H2z"/></svg> 7300</span>
+            </div>
+            <div class="tags">
+              <span class="tag-video">硬核</span>
+              <span class="tag">材料</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- ===== 相关资讯模块 ===== -->
+  <section class="news-section" id="section-news">
+    <div class="container">
+      <div class="section-title">
+        <h2>相关资讯</h2>
+        <p>掌握最新行业动态与安全警示</p>
+      </div>
+      <div class="section-line"></div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="news-date">2026-02-10</div>
+          <h3 class="news-title">某射击场炸膛事故调查：违规复装弹是主因</h3>
+          <p class="news-desc">调查组通报了事故发生经过，并给出三点安全建议。</p>
+          <a href="#" class="news-link">查看详情 →</a>
+        </article>
+        <article class="news-card">
+          <div class="news-date">2026-02-02</div>
+          <h3 class="news-title">如何判断枪管已到寿命？内窥镜实测指南</h3>
+          <p class="news-desc">通过内窥镜观察膛线磨损程度，这五个特征说明该换枪管了。</p>
+          <a href="#" class="news-link">查看详情 →</a>
+        </article>
+        <article class="news-card">
+          <div class="news-date">2026-01-21</div>
+          <h3 class="news-title">军用枪械比民用枪械更耐炸膛？对比数据出炉</h3>
+          <p class="news-desc">两组样本测试结果表明，军用标准在极端环境下的余量设计确实更高。</p>
+          <a href="#" class="news-link">查看详情 →</a>
+        </article>
+        <article class="news-card">
+          <div class="news-date">2026-01-15</div>
+          <h3 class="news-title">新手射击最容易犯的5个危险动作</h3>
+          <p class="news-desc">包括枪口对人、手指放扳机上、未关保险等，看看你中了几个？</p>
+          <a href="#" class="news-link">查看详情 →</a>
+        </article>
+        <article class="news-card">
+          <div class="news-date">2026-01-06</div>
+          <h3 class="news-title">炸膛事故中的弹片伤害：不只是枪管碎裂那么简单</h3>
+          <p class="news-desc">医学专家解析炸膛弹道的二次伤害模式，以及如何做好防护。</p>
+          <a href="#" class="news-link">查看详情 →</a>
+        </article>
+        <article class="news-card">
+          <div class="news-date">2025-12-28</div>
+          <h3 class="news-title">枪械清洁工具怎么选？新手入门套装推荐</h3>
+          <p class="news-desc">通条、刷子、润滑油型号怎么配？一个好工具包决定枪械寿命。</p>
+          <a href="#" class="news-link">查看详情 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- ===== 常见问题 FAQ ===== -->
+  <section class="faq-section" id="section-faq">
+    <div class="container">
+      <div class="section-title">
+        <h2>常见问题</h2>
+        <p>关于炸膛的一切，这里都有答案</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item active">
+          <div class="faq-question">
+            <i class="fas fa-fire"></i>
+            <h3>《红海行动》中蛟龙队员的步枪是否出现过炸膛情节？</h3>
+            <span class="faq-icon"></span>
+          </div>
+          <div class="faq-answer">
+            <ul>
+              <li>片中并没有步枪炸膛的正面镜头，但在巷战场景中有枪管过热冒烟的细节。</li>
+              <li>剧组为了追求真实，专门咨询了军事顾问了解炸膛可能性。</li>
+              <li>现实中的83式自动步枪在极端连续射击后确实存在过热风险。</li>
+              <li>炸膛情节在电影里通常为戏剧冲突服务，本片更强调战术配合。</li>
+              <li>建议关注片尾花絮，可看到枪械指导如何做安全检查。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-film"></i>
+            <h3>《疾速追杀》里约翰·维克的手枪为何从不卡壳或炸膛？</h3>
+            <span class="faq-icon"></span>
+          </div>
+          <div class="faq-answer">
+            <ul>
+              <li>这是电影叙事逻辑的需要，主角光环下武器可靠性被理想化。</li>
+              <li>实际拍摄中基努·里维斯使用了定制改装的Glock，测试超过数万发。</li>
+              <li>道具组每次开拍前都会深度清洁并更换复进弹簧。</li>
+              <li>现实中任何枪械都需要定期维护，影片中主角的完美状态是刻意设计。</li>
+              <li>该系列枪械师塔兰·巴特勒曾公开过完整的改装清单。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-question-circle"></i>
+            <h3>《逃出绝命镇》中主角用枪打中座椅的桥段，现实中可能吗？</h3>
+            <span class="faq-icon"></span>
+          </div>
+          <div class="faq-answer">
+            <ul>
+              <li>弹头击中座椅骨架确实可能造成跳弹，但概率极低。</li>
+              <li>电影里的效果夸大了子弹转向能力，现实中会以不规则角度反弹。</li>
+              <li>需要座椅金属骨架硬度足够高且入射角较小才可能发生。</li>
+              <li>拍摄团队通过预定钢丝和CG特效合成了这个镜头。</li>
+              <li>现实中不穿防弹衣用座椅挡子弹，风险比电影里高得多。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-shield-alt"></i>
+            <h3>《野战排》中M16炸膛导致士兵伤亡的传闻是否真实？</h3>
+            <span class="faq-icon"></span>
+          </div>
+          <div class="faq-answer">
+            <ul>
+              <li>越战早期M16确实因设计争议出现过故障，但官方记录中炸膛案例极少。</li>
+              <li>主要问题集中在卡壳和枪机闭锁不良，而不是枪管爆炸。</li>
+              <li>电影《野战排》中有一处卡壳故障表演，被部分观众误读为炸膛。</li>
+              <li>美军后来更换了镀铬枪膛和缓冲缓冲垫，可靠性显著提升。</li>
+              <li>这个传闻属于典型的口误式历史记忆，影视传播放大了误解。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-star"></i>
+            <h3>《狙击手》电影里冷枪冷炮运动中，炸膛风险如何避免？</h3>
+            <span class="faq-icon"></span>
+          </div>
+          <div class="faq-answer">
+            <ul>
+              <li>影片中志愿军战士极其注重枪械保养，每次射击后都清理枪管。</li>
+              <li>当时使用的莫辛-纳甘步枪结构简单可靠，炸膛概率本身较低。</li>
+              <li>狙击手会控制射速，避免枪管过热导致金属强度下降。</li>
+              <li>弹药使用前会逐发检查底火和装药量是否正常。</li>
+              <li>冷枪冷炮战术要求“一枪一换”，也降低了连续射击风险。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <i class="fas fa-video"></i>
+            <h3>《战狼2》中AK47炸膛镜头是否经过安全特技处理？</h3>
+            <span class="faq-icon"></span>
+          </div>
+          <div class="faq-answer">
+            <ul>
+              <li>那是预制的道具枪管内部预埋了爆破装置，并非真枪实弹炸膛。</li>
+              <li>特技团队在枪管内安装了遥控引爆器和仿真碎片。</li>
+              <li>拍摄时使用的真枪经过专业改造，仅保留外部造型。</li>
+              <li>现场有烟火特效师和枪械师共同确认安全距离后引爆。</li>
+              <li>电影幕后特辑展示过这套“炸膛装置”的制作过程。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== 评论留言模块 ===== -->
+  <section class="comment-section" id="section-comment">
+    <div class="container">
+      <div class="section-title">
+        <h2>观众留言</h2>
+        <p>你的看法，对我们很重要</p>
+      </div>
+      <div class="section-line"></div>
+      <div class="comment-container">
+        <!-- 发布留言表单 -->
+        <div class="comment-form-wrap">
+          <input type="text" placeholder="你的昵称" maxlength="20">
+          <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+          <button class="submit-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M12 19V5M5 12l7-7 7 7"/>
+            </svg>
+            发布留言
+          </button>
+        </div>
+        <!-- 历史评论滚动列表 -->
+        <div class="comment-list-wrap">
+          <div class="comment-list" id="commentList">
+            <!-- 评论由 JS 动态生成 -->
+          </div>
+          <div class="comment-loadmore">
+            向下滑动查看更多
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== 页脚 ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 膛线社. 本站内容仅供军事科普与学习交流，请遵守国家法律法规。</p>
+      <p style="margin-top: 6px; font-size: 13px;">免责声明：部分警务素材来源于影视公开资料，使用时请以官方指南为准。</p>
+    </div>
+  </footer>
+  <!-- ===== 评论生成脚本 ===== -->
+  <script>
+    (function () {
+      const comments = [
+        { name: "膛线观察员", tag: "热议", time: "2026-02-18 14:22", text: "终于有人把撸管炸膛讲清楚了，之前一直以为只是玩梗。" },
+        { name: "北方射手", tag: "理性", time: "2026-02-18 11:05", text: "干货满满，尤其是关于弹药质量的对比，太真实了。" },
+        { name: "影视考据党", tag: "观点", time: "2026-02-18 09:40", text: "《战狼2》那段炸膛原来是特技，我还以为真炸了！" },
+        { name: "隔窗听雨", tag: "精彩", time: "2026-02-17 22:18", text: "视频里的三维动画超清晰，内膛磨损那一块学到了。" },
+        { name: "安全第一", tag: "评论", time: "2026-02-17 20:31", text: "建议新手都来看看这个，安全射击真的不是小事。" },
+        { name: "西风猎手", tag: "催更", time: "2026-02-17 18:02", text: "什么时候出一期关于霰弹枪炸膛的？期待很久了。" },
+        { name: "老枪民", tag: "好评", time: "2026-02-17 15:47", text: "这网站的科普比某些所谓专家的文章靠谱多了。" },
+        { name: "摸鱼突击手", tag: "讨论", time: "2026-02-17 12:19", text: "想问一下，枪管进水后直接射击会不会炸膛？" },
+        { name: "南疆飞狐", tag: "理性", time: "2026-02-17 10:08", text: "92式手枪的极限寿命是3000发，但很多人没算上维护成本。" },
+        { name: "战术喵", tag: "热门", time: "2026-02-16 23:55", text: "评论区有内味了，全是军事大佬，爱看多发。" },
+        { name: "直男CQB", tag: "观点", time: "2026-02-16 21:36", text: "其实影视剧最大的误导是炸膛会像烟花一样，实际更吓人。" },
+        { name: "风清扬", tag: "好评", time: "2026-02-16 19:43", text: "资讯列表的日期怎么都是2026年的？更新好快，喜欢。" },
+        { name: "核桃不是枣", tag: "精彩", time: "2026-02-16 16:27", text: "那个环形仪表盘很好看，虽然看不懂数据，但觉得厉害。" },
+        { name: "无限枪制", tag: "热议", time: "2026-02-16 14:11", text: "关于膛线磨损的判定标准，能参考美军ATP-3-22.9吗？" },
+        { name: "黑色贝雷帽", tag: "评论", time: "2026-02-16 12:52", text: "小编能否科普一下P226炸膛的传闻？网上说法不一。" },
+        { name: "战术啫喱", tag: "催更", time: "2026-02-16 10:21", text: "希望出一期枪械保养的完整实操视频，图文版不过瘾。" },
+        { name: "极地海豹", tag: "热门", time: "2026-02-15 23:40", text: "这个网站的配色舒服，而且加载速度快，体验好。" },
+        { name: "信使M4", tag: "观点", time: "2026-02-15 21:19", text: "炸膛本质是压力失控，和堵弹头、复装药过量都有关系。" },
+        { name: "沙雕军迷", tag: "讨论", time: "2026-02-15 18:57", text: "《红海行动》那个拖把式步枪真的很经典，就是热度不够。" },
+        { name: "夜玫瑰", tag: "好评", time: "2026-02-15 16:33", text: "留言区氛围挺好，大家都很真诚，没有恶意引战。" },
+        { name: "荒漠屠夫", tag: "理性", time: "2026-02-15 13:48", text: "看完了全部FAQ，第4条关于野战排的解答纠正了我的误区。" },
+        { name: "弹壳收藏家", tag: "精彩", time: "2026-02-15 11:26", text: "希望多放些高清炸膛案例图，找同类素材很久了。" },
+        { name: "仓鼠装弹", tag: "热议", time: "2026-02-15 09:14", text: "三发点射的保险意义被很多人忽略了，这期讲得好。" },
+        { name: "夜间红点", tag: "评论", time: "2026-02-14 22:03", text: "刚收藏，准备推荐给一起玩游戏的战友，避免真人受伤。" },
+        { name: "自由人LeLe", tag: "催更", time: "2026-02-14 20:17", text: "求问下次直播会不会拆解一支真铁？坐等。" },
+        { name: "墨镜老兵", tag: "观点", time: "2026-02-14 17:55", text: "没有坏枪，只有懒人。保养不到位是炸膛第一诱因。" },
+        { name: "热力学之怒", tag: "热门", time: "2026-02-14 15:29", text: "物理课上讲膛压一直抽象，看了你们的动画一下就懂了。" },
+        { name: "皮筋狙神", tag: "讨论", time: "2026-02-14 12:44", text: "想问一下，手枪空仓挂机状态能看出炸膛隐患吗？" },
+        { name: "南洋榴弹", tag: "好评", time: "2026-02-14 10:09", text: "资讯更新非常勤快，看得出站长是真爱枪械。" },
+        { name: "双马尾战术", tag: "热议", time: "2026-02-13 23:31", text: "第一次晓得撸管是拉动套筒的意思，是我网速慢了，哈哈。" },
+        { name: "红旗车组", tag: "理性", time: "2026-02-13 21:16", text: "FAQ里关于《狙击手》的细节很到位，导演张艺谋确实较真。" },
+        { name: "无声黑豹", tag: "精彩", time: "2026-02-13 18:53", text: "期待后续出关于中国81杠的专篇，全网都在等。" },
+        { name: "南湖小舟", tag: "观点", time: "2026-02-13 16:37", text: "评论区人均知识分子，只有我在看热闹吗？" },
+        { name: "格洛克信徒", tag: "讨论", time: "2026-02-13 14:15", text: "Glock的保险机制确实能降低走火，但炸膛无法完全避免。" },
+        { name: "装甲黄瓜", tag: "热门", time: "2026-02-13 11:42", text: "终于有靠谱的军事科普站了，已推荐给军校同学。" },
+        { name: "战地记者", tag: "好评", time: "2026-02-13 09:26", text: "希望增加文章语音朗读功能，晚上看文字容易眼疲劳。" },
+        { name: "黑猫警长", tag: "催更", time: "2026-02-12 23:51", text: "下一期可以做99式坦克炮炸膛的原因分析吗？" },
+        { name: "战术平底锅", tag: "热议", time: "2026-02-12 21:38", text: "那个模拟仪表盘的数据，和美军弹道实验室的公开数据吻合。" },
+        { name: "北境守卫", tag: "评论", time: "2026-02-12 19:22", text: "手机端排版很清爽，没有花里胡哨的弹窗，舒服。" },
+        { name: "自旋稳定", tag: "理性", time: "2026-02-12 16:57", text: "关于子弹出膛旋转的科里奥利力科普，建议单独开一期。" },
+        { name: "咖啡因射手", tag: "精彩", time: "2026-02-12 14:13", text: "收藏夹已满，每一个视频都想看完，这才是军事内容该有的样子。" },
+        { name: "流浪的子弹", tag: "讨论", time: "2026-02-12 11:48", text: "看到评论区有战友问复装弹教程，提醒一下新手慎碰。" },
+        { name: "复古蓝调", tag: "好评", time: "2026-02-12 09:32", text: "界面设计高级，卡片圆角很舒适，更新也勤快。" },
+        { name: "拆解狂人", tag: "热议", time: "2026-02-11 22:26", text: "枪管内部到底是镀铬好还是氮化好？求专业对比。" },
+        { name: "西伯利亚雪橇", tag: "热门", time: "2026-02-11 20:03", text: "《疾速追杀》的枪械师确实牛，可惜现实中很难学到。" },
+        { name: "狙击镜里有雾", tag: "观点", time: "2026-02-11 17:46", text: "冷枪冷炮那期画面太真实了，致敬最可爱的人。" },
+        { name: "迷彩寄居蟹", tag: "评论", time: "2026-02-11 15:34", text: "手机端评论翻页很顺滑，没有那种笨重加载感。" },
+        { name: "天际线猎人", tag: "催更", time: "2026-02-11 12:55", text: "希望出狙击手专题，把各国狙击教材里的武器故障都讲讲。" },
+        { name: "最后一发子弹", tag: "好评", time: "2026-02-11 10:27", text: "没有广告弹窗就够给力了，内容还这么硬核，必须扩散。" },
+        { name: "水木清华", tag: "精彩", time: "2026-02-11 08:16", text: "评论区居然没有吵架，这个氛围爱了，常驻！" }
+      ];
+      // 时间戳降序排序
+      comments.sort((a, b) => new Date(b.time) - new Date(a.time));
+      const list = document.getElementById('commentList');
+      comments.forEach((c, i) => {
+        const item = document.createElement('div');
+        item.className = 'comment-item';
+        // 头像首字符
+        const avatarChar = c.name.charAt(0);
+        // 随机互动数
+        const likes = Math.floor(Math.random() * 1000);
+        const replies = Math.floor(Math.random() * 51);
+        item.innerHTML = `
+          <div class="comment-user">
+            <div class="user-info">
+              <div class="avatar">${avatarChar}</div>
+              <span class="user-name">${c.name}</span>
+            </div>
+            <span class="comment-time">${c.time}</span>
+          </div>
+          <span class="comment-tag">🔥 ${c.tag}</span>
+          <p class="comment-text">${c.text}</p>
+          <div class="comment-actions">
+            <span class="reply">回复</span>
+            <div class="stats">
+              <span>👍 ${likes}</span>
+              <span>💬 ${replies}</span>
+            </div>
+          </div>
+        `;
+        list.appendChild(item);
+      });
+    })();
+  </script>
+  <!-- ===== FAQ 手风琴交互 ===== -->
+  <script>
+    document.querySelectorAll('.faq-question').forEach(q => {
+      q.addEventListener('click', function () {
+        const item = this.parentElement;
+        const isActive = item.classList.contains('active');
+        // 关闭所有
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+        if (!isActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+  </script>
+  <!-- ===== JSON-LD 结构化数据 ===== -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "《红海行动》中蛟龙队员的步枪是否出现过炸膛情节？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "片中并没有步枪炸膛的正面镜头，但在巷战场景中有枪管过热冒烟的细节。剧组为了追求真实，专门咨询了军事顾问了解炸膛可能性。现实中的83式自动步枪在极端连续射击后确实存在过热风险。炸膛情节在电影里通常为戏剧冲突服务，本片更强调战术配合。建议关注片尾花絮，可看到枪械指导如何做安全检查。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "《疾速追杀》里约翰·维克的手枪为何从不卡壳或炸膛？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "这是电影叙事逻辑的需要，主角光环下武器可靠性被理想化。实际拍摄中基努·里维斯使用了定制改装的Glock，测试超过数万发。道具组每次开拍前都会深度清洁并更换复进弹簧。现实中任何枪械都需要定期维护，影片中主角的完美状态是刻意设计。该系列枪械师塔兰·巴特勒曾公开过完整的改装清单。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "《逃出绝命镇》中主角用枪打中座椅的桥段，现实中可能吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "弹头击中座椅骨架确实可能造成跳弹，但概率极低。电影里的效果夸大了子弹转向能力，现实中会以不规则角度反弹。需要座椅金属骨架硬度足够高且入射角较小才可能发生。拍摄团队通过预定钢丝和CG特效合成了这个镜头。现实中不穿防弹衣用座椅挡子弹，风险比电影里高得多。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "《野战排》中M16炸膛导致士兵伤亡的传闻是否真实？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "越战早期M16确实因设计争议出现过故障，但官方记录中炸膛案例极少。主要问题集中在卡壳和枪机闭锁不良，而不是枪管爆炸。电影《野战排》中有一处卡壳故障表演，被部分观众误读为炸膛。美军后来更换了镀铬枪膛和缓冲缓冲垫，可靠性显著提升。这个传闻属于典型的口误式历史记忆，影视传播放大了误解。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "《狙击手》电影里冷枪冷炮运动中，炸膛风险如何避免？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "影片中志愿军战士极其注重枪械保养，每次射击后都清理枪管。当时使用的莫辛-纳甘步枪结构简单可靠，炸膛概率本身较低。狙击手会控制射速，避免枪管过热导致金属强度下降。弹药使用前会逐发检查底火和装药量是否正常。冷枪冷炮战术要求“一枪一换”，也降低了连续射击风险。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "《战狼2》中AK47炸膛镜头是否经过安全特技处理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "那是预制的道具枪管内部预埋了爆破装置，并非真枪实弹炸膛。特技团队在枪管内安装了遥控引爆器和仿真碎片。拍摄时使用的真枪经过专业改造，仅保留外部造型。现场有烟火特效师和枪械师共同确认安全距离后引爆。电影幕后特辑展示过这套“炸膛装置”的制作过程。"
+          }
+        }
+      ]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "炸膛瞬间合集：监控画面逐帧解析",
+      "description": "通过高速摄影和监控回放，逐帧拆解各类枪械炸膛瞬间的动力学过程。",
+      "thumbnailUrl": "https://example.com/thumbnails/zhatang-001.jpg",
+      "uploadDate": "2026-02-15",
+      "duration": "PT4M36S",
+      "publisher": {
+        "@type": "Organization",
+        "name": "膛线社"
+      }
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "某射击场炸膛事故调查：违规复装弹是主因",
+      "datePublished": "2026-02-10",
+      "dateModified": "2026-02-12",
+      "author": {
+        "@type": "Organization",
+        "name": "膛线社"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "膛线社"
+      },
+      "description": "调查组通报了事故发生经过，并给出三点安全建议。"
+    }
+  </script>
+</body>
+</html>
